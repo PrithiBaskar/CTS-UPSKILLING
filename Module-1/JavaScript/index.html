@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Community Event Portal</title>
+
+<style>
+body{font-family:Arial;background:#f4f4f4;padding:10px}
+h2{text-align:center}
+#events div{background:#fff;margin:5px;padding:10px;border-radius:5px}
+input,select,button{padding:6px;margin:5px}
+#msg{color:green;font-weight:bold}
+</style>
+</head>
+
+<body>
+
+<h2>Community Event Portal</h2>
+
+<input id="search" placeholder="Search Event">
+
+<select id="category">
+<option>All</option>
+<option>Music</option>
+<option>Workshop</option>
+</select>
+
+<button onclick="loadEvents()">Load Events</button>
+
+<div id="events"></div>
+
+<h3>Registration Form</h3>
+
+<form id="regForm">
+
+<input name="name" placeholder="Name">
+
+<input name="email" placeholder="Email">
+
+<select name="event">
+<option>Music Night</option>
+<option>Baking Workshop</option>
+</select>
+
+<button id="registerBtn">
+Register
+</button>
+
+</form>
+
+<p id="msg"></p>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="main.js"></script>
+
+</body>
+</html>

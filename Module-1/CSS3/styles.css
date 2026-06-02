@@ -1,0 +1,196 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Universal Selector */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* Body Styling */
+body{
+font-family:'Poppins',sans-serif;
+background:#F5F7FA url("bg.jpg") no-repeat center/cover;
+color:#333;
+line-height:1.6;
+padding:15px;
+}
+
+/* Header Styles */
+#mainHeader{
+background:linear-gradient(135deg,#2563EB,#06B6D4);
+color:white;
+text-align:center;
+padding:20px;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* Element Selector */
+h2{
+font-size:28px;
+text-transform:uppercase;
+letter-spacing:2px;
+}
+
+/* Class Selector */
+.eventCard{
+background:white;
+padding:15px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:8px;
+box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+
+/* Group Selector */
+h3,p{
+margin:8px 0;
+}
+
+/* Navigation */
+nav{
+background:#1E293B;
+padding:12px;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+nav ul{
+list-style:none;
+}
+
+nav li{
+display:inline-block;
+margin-right:15px;
+}
+
+nav a:link{
+color:white;
+text-decoration:none;
+}
+
+nav a:visited{
+color:#ddd;
+}
+
+nav a:hover{
+color:#FACC15;
+}
+
+nav a:active{
+color:red;
+}
+
+/* Highlight Banner */
+.highlight{
+background:rgba(250,204,21,.8);
+padding:10px;
+text-align:center;
+font-weight:bold;
+border-radius:6px;
+margin-bottom:10px;
+}
+
+/* Table Styling */
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+margin:10px 0;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+
+th{
+background:#2563EB;
+color:white;
+}
+
+tr:nth-child(even){
+background:#f2f2f2;
+}
+
+/* Form Styling */
+form{
+background:white;
+padding:15px;
+margin-top:10px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin:5px 0;
+border:1px solid #CBD5E1;
+border-radius:5px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+outline:2px solid #2563EB;
+}
+
+/* Button */
+button{
+background:#2563EB;
+color:white;
+padding:8px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1D4ED8;
+}
+
+/* Multi Column News */
+.news{
+column-count:2;
+column-gap:30px;
+column-rule:1px solid gray;
+background:white;
+padding:15px;
+margin-top:10px;
+border-radius:8px;
+}
+
+/* Footer */
+footer{
+background:#1E293B;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:15px;
+border-radius:8px;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+nav li{
+display:block;
+margin:8px 0;
+}
+
+.news{
+column-count:1;
+}
+
+body{
+font-size:14px;
+}
+
+h2{
+font-size:22px;
+}
+}
